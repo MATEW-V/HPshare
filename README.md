@@ -1,6 +1,7 @@
 install python
 
 open Windows Powershell
+
 pip install opencv-python paho-mqtt pillow
 
 make a folder with these files
