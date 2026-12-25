@@ -18,6 +18,6 @@ make a shortcut for hpshare.py and put in ur desktop or wherever
 
 check terminal if it says ok
 
-use the shortcut
+use the shortcut for normal use
 
 @ me or call or wtv if u need help 
